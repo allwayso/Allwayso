@@ -13,9 +13,9 @@
 
 | Now Building | Featured | [TIL](https://github.com/allwayso/TIL) |
 | --- | --- | --- |
-| **[learn-pi-agent](https://github.com/allwayso/learn-pi-agent)**<br>从零复刻 AI Agent 运行时 | **[CookingSimulator](https://github.com/allwayso/CookingSimulator)**<br>Unity 像素做菜模拟器 | <!-- TIL:1 --> **[Shutdown, chaotic and rebuild](https://github.com/allwayso/TIL/blob/main/Shutdown%2C%20chaotic%20and%20rebuild.md)** - 2026-12-05|
-| Agent tool calling 引擎 | **[tinyrenderer](https://github.com/allwayso/tinyrenderer)**<br>C++ 软渲染器 | <!-- TIL:2 --> **[LF or CRLF](https://github.com/allwayso/TIL/blob/main/LF%20or%20CRLF.md)** - 2026-10-10|
-| LLM streaming 与 event stream | **[cs231n](https://github.com/allwayso/cs231n)**<br>Stanford CV 笔记与代码 | <!-- TIL:3 --> **[【CSAPP】Chapter2 Representing and Manipulating Information](https://github.com/allwayso/TIL/blob/main/%E3%80%90CSAPP%E3%80%91Chapter2%20Representing%20and%20Manipulating%20Information.md)** - 2026-10-10|
+| **[learn-pi-agent](https://github.com/allwayso/learn-pi-agent)**<br>从零复刻 AI Agent 运行时 | **[CookingSimulator](https://github.com/allwayso/CookingSimulator)**<br>Unity 像素做菜模拟器 | <!-- TIL:1 --> **[P=NP？](https://github.com/allwayso/TIL/blob/main/P%3DNP%EF%BC%9F.md)** - 2026-12-09|
+| Agent tool calling 引擎 | **[tinyrenderer](https://github.com/allwayso/tinyrenderer)**<br>C++ 软渲染器 | <!-- TIL:2 --> **[RSI && AI Research && Evaluator](https://github.com/allwayso/TIL/blob/main/Interviews%2F%5BAfterInterview%5D%20ep01%20LilianWeng.md)** - 2026-12-09|
+| LLM streaming 与 event stream | **[cs231n](https://github.com/allwayso/cs231n)**<br>Stanford CV 笔记与代码 | <!-- TIL:3 --> **[Lilian Weng on Recursive Self-Improvement & the Future of AI Research | SGLang Summit 2026 - YouTube](https://github.com/allwayso/TIL/blob/main/Interviews%2F%5Btranscript%5D%20Lilian%20Weng%20on%20Recursive%20Self-Improvement%20%26%20the%20Future%20of%20AI%20Research%20SGLang%20Summit%202026%20-%20YouTube.md)** - 2026-12-09|
 
 ---
 
